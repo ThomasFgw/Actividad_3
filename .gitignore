@@ -1,3 +1,17 @@
+# Entorno virtual
+venv/
+*.pyc
+__pycache__/
+
+# Archivos de configuración sensibles
+*.env
+.env
+
+# Archivos de Django
 db.sqlite3
-venv
-__pycache__
+/media
+/staticfiles
+
+# Archivos de VSCode / PyCharm
+.vscode/
+.idea/
